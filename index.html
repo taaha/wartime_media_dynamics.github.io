@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wartime Media Dynamics in Emerging Democracies</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background-color: #fafafa;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #b30000;
+      color: #fff;
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-weight: 600;
+    }
+    header h2 {
+      margin-top: .5rem;
+      font-weight: 300;
+      font-size: 1.1rem;
+      color: #f3f3f3;
+    }
+    .authors {
+      text-align: center;
+      font-style: italic;
+      margin-top: .5rem;
+    }
+    main {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      margin-bottom: 2.5rem;
+    }
+    h3 {
+      border-left: 4px solid #b30000;
+      padding-left: .75rem;
+      font-weight: 600;
+    }
+    p, li {
+      font-size: 1.05rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    footer {
+      background: #111;
+      color: #eee;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: .9rem;
+    }
+    a {
+      color: #b30000;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .links {
+      text-align: center;
+      margin-top: 1rem;
+    }
+    .links a {
+      display: inline-block;
+      margin: .25rem .75rem;
+      background: #b30000;
+      color: #fff;
+      padding: .4rem .9rem;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: background 0.2s ease;
+    }
+    .links a:hover { background: #8a0000; }
+    .poster-container {
+      text-align: center;
+      margin: 2rem 0;
+    }
+    iframe {
+      width: 100%;
+      height: 800px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    @media (max-width: 768px) {
+      iframe { height: 600px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Wartime Media Dynamics in Emerging Democracies</h1>
+    <h2>Case Study of Pakistani Media in May&nbsp;2025 Indo-Pak Conflict</h2>
+    <div class="authors">
+      <p>Taaha&nbsp;Saleem&nbsp;Bajwa<br><em>Independent Researcher</em></p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h3>Abstract</h3>
+      <p>
+        Democracies rely on opposition and dissent to function, but in emerging democracies, freedom of speech is often restricted—an effect that intensifies during regional conflicts. 
+        This study examines how the India–Pakistan conflict of May 2025 influenced Pakistani media coverage. 
+        Analyzing ~2,600 news articles from three major newspapers using a large language model (LLM), the study found that war-related reporting significantly overshadowed coverage of political opposition and dissent. 
+        These findings highlight how conflict can marginalize democratic discourse and underscore the need to safeguard press freedom in volatile regions.
+      </p>
+    </section>
+
+    <section>
+      <h3>Methodology</h3>
+      <p>
+        We used GPT-4.1-Nano to classify articles into three categories—<strong>India-Pakistan Conflict</strong>, <strong>Opposition and Dissent</strong>, and <strong>Other</strong>. 
+        The dataset comprised national news articles from April–May 2025 across <em>The News</em>, <em>Dawn</em>, and <em>The Express Tribune</em>. 
+        Embeddings (<code>text-embedding-3-small</code>) and t-SNE visualization were used to analyze clustering patterns across pre-tension, tension, war, and post-war phases.
+      </p>
+    </section>
+
+    <section>
+      <h3>Key Findings</h3>
+      <ul>
+        <li>Conflict coverage sharply increased during active war, while dissent coverage dropped drastically.</li>
+        <li>Even after the ceasefire, conflict narratives continued to dominate news space.</li>
+        <li>Democratic discourse remained marginalized long after hostilities ended.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Poster</h3>
+      <div class="poster-container">
+        <iframe src="Academic%20Research%20Poster%20in%20Red%20and%20White%20Contemporary%20Style_20250927_122706_0000.pdf"></iframe>
+      </div>
+      <div class="links">
+        <a href="2_Wartime_Media_Dynamics_in_Em.pdf" target="_blank">📄 Full Paper (PDF)</a>
+        <a href="Academic%20Research%20Poster%20in%20Red%20and%20White%20Contemporary%20Style_20250927_122706_0000.pdf" target="_blank">🖼 View Poster</a>
+      </div>
+    </section>
+
+    <section>
+      <h3>Future Directions</h3>
+      <p>
+        Future work will include human annotation validation, longitudinal extension, and comparative analysis with Indian media and social-media platforms to assess how nationalistic narratives shape information ecosystems during conflict.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Taaha Saleem Bajwa | Presented at COLM 2025 (Under Review)</p>
+    <p><a href="mailto:taaha.s.bajwa@gmail.com">taaha.s.bajwa@gmail.com</a></p>
+  </footer>
+</body>
+</html>
